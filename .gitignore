@@ -1,0 +1,14 @@
+/vendor/
+/composer.phar
+/runtime/
+/web/assets/
+/.env
+/.env.*
+/.idea/
+/.vscode/
+/node_modules/
+/tests/_output/
+/.DS_Store
+/.phpunit.result.cache
+/.docker/*
+/.vagrant/

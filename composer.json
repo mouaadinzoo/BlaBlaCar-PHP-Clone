@@ -1,0 +1,39 @@
+{
+    "name": "mouaadinzoo/blablacar-php-clone",
+    "description": "BlaBlaCar-style carpooling app built with Yii2 (PHP 7.4)",
+    "require": {
+        "php": ">=7.4.0",
+        "yiisoft/yii2": "~2.0.45",
+        "yiisoft/yii2-swiftmailer": "~2.0.0",
+        "yiisoft/yii2-bootstrap4": "~2.0.0",
+        "yiisoft/yii2-gii": "~2.2.0"
+    },
+    "require-dev": {
+        "yiisoft/yii2-debug": "~2.1.0"
+    },
+    "config": {
+        "process-timeout": 2000,
+        "fxp-asset": {
+            "installer-paths": {
+                "vendor/bower-asset/{$name}": [
+                    "bower-asset/jquery",
+                    "bower-asset/bootstrap"
+                ]
+            }
+        },
+        "allow-plugins": {
+            "yiisoft/yii2-composer": true
+        }
+    },
+    "extra": {
+        "asset-packagist": {
+            "enabled": false
+        }
+    },
+    "repositories": [
+        {
+            "type": "composer",
+            "url": "https://asset-packagist.org"
+        }
+    ]
+}
